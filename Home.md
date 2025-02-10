@@ -20,6 +20,10 @@ There is no framework selected. This will be part of the work. You should carefu
 
 The project uses _GitHub_ and the underlying _git_ tool. You should make some effort to understand the basics of _git_ and some of the extensions to _git_ provided by _GitHub_. We will have several discussions about this to focus your work, but to start you can look for a basics guide on the Internet. As with everything related to this project, you should document which site, noting the specific start page URL you used to gain some understanding of this topic. Some _git_ terms to get familiar with are commit, push, pull and branch. Some _GitHub_ terms to get familiar with are pull request and a general comprehension of the basic _GitHub_ layout.
 
+## Existing Assets
+
+A preliminary data model is provided as a document page. This will turn into code in some way, but we will review it first and attempt to draw some conclusions about what assumptions it makes, how it matches the product requirements and if it is good enough for our project.
+
 ## Glossary
 
 Here are some terms that will be used. In all cases, you should only apply this glossary to this project. Most work efforts will have a clearer vision of what is being built and a specific definition for some of the terms.
