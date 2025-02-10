@@ -4,7 +4,7 @@
 
 This project is a subscription management tool to allow tracking of various subscription types
 
-The [Requirements]() are similar to the product or service description delivered to a team. You should expect these to change over the project.
+The [Requirements](https://github.com/falcontechnologies/wex-2025/wiki/Requirements) are similar to the product or service description delivered to a team. You should expect these to change over the project.
 
 ## Things to know
 
@@ -12,9 +12,9 @@ Since this may be the first time you've worked on a project, here are several to
 
 ### Basic Tools
 
-You can use any editor or code tool that you are comfortable with. Some suggestions are things like [VSCode]() or [vim - vi improved]() but any tool will work. There are lots out there. This will differ based on your computer operating system, but both _VSCode_ and _vim_ are available on all operating systems that you might use for this WEX session.
+You can use any editor or code tool that you are comfortable with. Some suggestions are things like [VSCode](https://code.visualstudio.com/) or [vim - vi improved](https://www.vim.org) but any tool will work. There are lots out there. This will differ based on your computer operating system, but both _VSCode_ and _vim_ are available on all operating systems that you might use for this WEX session.
 
-The project uses [Python]() and you are expected to have a rudimentary understanding of this which you have probably already gained in class. The group will need to select a specific version of Python to do the development.
+The project uses [Python](https://www.python.org/) and you are expected to have a rudimentary understanding of this which you have probably already gained in class. The group will need to select a specific version of Python to do the development. The team should also have a plan to create a consistent development environment using something like [pip - 1](https://docs.python.org/3/installing/index.html) [pip - 2](https://pip.pypa.io/en/stable/installation/) [pip - 3](https://python.land/virtual-environments/installing-packages-with-pip), [uv](https://docs.astral.sh/uv/) or [podman](https://podman.io) and [here](https://developers.redhat.com/articles/2023/09/05/beginners-guide-python-containers#). Note that _pip_ and _uv_ are package managers and support the idea of a virtual environment while _podman_ is a container system.
 
 There is no framework selected. This will be part of the work. You should carefully read the requirements before thinking about a framework and discuss with the team before doing any work on selecting a framework. Don't worry about this to start, it will become clearer as we progress.
 
