@@ -20,7 +20,8 @@ Some terms may be unfamiliar to you. Ask about anything you are unfamiliar with.
 
 # Model
 
-```CREATE TABLE IF NOT EXISTS user (
+```
+CREATE TABLE IF NOT EXISTS user (
   id            INT PRIMARY KEY,
   username      TEXT NOT NULL,
   password      TEXT NOT NULL,
